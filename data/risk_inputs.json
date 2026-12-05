@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T03:44:06+00:00",
+ "generated_at": "2026-12-05T13:37:09+00:00",
  "source": "yfinance + FRED via GitHub Actions",
  "fred": {},
  "prices": {
@@ -40,8 +40,8 @@
   },
   "BZ=F": {
    "last_date": "2026-12-04",
-   "last": 91.44,
-   "ret_3m": -5.03
+   "last": 91.63,
+   "ret_3m": -4.83
   },
   "QQQ": {
    "last_date": "2026-12-04",

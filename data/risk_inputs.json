@@ -1,71 +1,71 @@
 {
- "generated_at": "2026-11-28T13:26:02+00:00",
+ "generated_at": "2026-12-05T03:44:06+00:00",
  "source": "yfinance + FRED via GitHub Actions",
  "fred": {},
  "prices": {
   "^GSPC": {
-   "last_date": "2026-11-27",
-   "last": 7297.4902,
-   "ret_3m": -5.37
+   "last_date": "2026-12-04",
+   "last": 7297.0698,
+   "ret_3m": -5.46
   },
   "RSP": {
-   "last_date": "2026-11-27",
-   "last": 218.38,
-   "ret_3m": -1.05
+   "last_date": "2026-12-04",
+   "last": 219.78,
+   "ret_3m": 0.36
   },
   "XLY": {
-   "last_date": "2026-11-27",
-   "last": 119.97,
-   "ret_3m": 2.35
+   "last_date": "2026-12-04",
+   "last": 119.95,
+   "ret_3m": 4.39
   },
   "XLP": {
-   "last_date": "2026-11-27",
-   "last": 92.68,
-   "ret_3m": 8.46
+   "last_date": "2026-12-04",
+   "last": 92.62,
+   "ret_3m": 9.51
   },
   "^VIX": {
-   "last_date": "2026-11-27",
-   "last": 23.81,
-   "ret_3m": 45.72
+   "last_date": "2026-12-04",
+   "last": 21.67,
+   "ret_3m": 37.85
   },
   "^VIX3M": {
-   "last_date": "2026-11-27",
-   "last": 23.82,
-   "ret_3m": 36.27
+   "last_date": "2026-12-04",
+   "last": 22.54,
+   "ret_3m": 28.0
   },
   "^TNX": {
-   "last_date": "2026-11-27",
-   "last": 4.936,
-   "ret_3m": 4.58
+   "last_date": "2026-12-04",
+   "last": 5.022,
+   "ret_3m": 4.97
   },
   "BZ=F": {
-   "last_date": "2026-11-27",
-   "last": 95.44,
-   "ret_3m": 6.86
+   "last_date": "2026-12-04",
+   "last": 91.44,
+   "ret_3m": -5.03
   },
   "QQQ": {
-   "last_date": "2026-11-27",
-   "last": 650.99,
-   "ret_3m": -9.13
+   "last_date": "2026-12-04",
+   "last": 654.41,
+   "ret_3m": -8.98
   },
   "MSFT": {
-   "last_date": "2026-11-27",
-   "last": 492.85,
-   "ret_3m": -4.03
+   "last_date": "2026-12-04",
+   "last": 450.0,
+   "ret_3m": -9.95
   },
   "ORCL": {
-   "last_date": "2026-11-27",
-   "last": 107.13,
-   "ret_3m": -28.98
+   "last_date": "2026-12-04",
+   "last": 97.52,
+   "ret_3m": -38.58
   }
  },
  "derived": {
-  "A10_spx_vs_ma10_pct": -0.09,
-  "A10_ma10": 7304.23,
-  "A2_spx_minus_rsp_3m": -4.32,
-  "A3_xly_minus_spx_3m": 7.72,
-  "A3_xly_xlp_vs_ma200_pct": -4.55,
-  "A4_vix_minus_vix3m": -0.01
+  "A10_spx_vs_ma10_pct": -0.65,
+  "A10_ma10": 7344.8,
+  "A2_spx_minus_rsp_3m": -5.82,
+  "A3_xly_minus_spx_3m": 9.85,
+  "A3_xly_xlp_vs_ma200_pct": -4.52,
+  "A4_vix_minus_vix3m": -0.87
  },
  "errors": {
   "BAMLH0A0HYM2": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=30)",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T01:28:56+00:00",
+ "generated_at": "2026-12-19T10:14:10+00:00",
  "source": "yfinance + FRED via GitHub Actions",
  "fred": {},
  "prices": {
@@ -9,19 +9,19 @@
    "ret_3m": -5.97
   },
   "RSP": {
-   "last_date": "2026-12-17",
-   "last": 212.57,
-   "ret_3m": 0.13
+   "last_date": "2026-12-18",
+   "last": 215.04,
+   "ret_3m": 1.11
   },
   "XLY": {
-   "last_date": "2026-12-17",
-   "last": 115.36,
-   "ret_3m": 3.9
+   "last_date": "2026-12-18",
+   "last": 117.67,
+   "ret_3m": 4.85
   },
   "XLP": {
-   "last_date": "2026-12-17",
-   "last": 88.02,
-   "ret_3m": 6.3
+   "last_date": "2026-12-18",
+   "last": 89.14,
+   "ret_3m": 8.81
   },
   "^VIX": {
    "last_date": "2026-12-18",
@@ -40,31 +40,31 @@
   },
   "BZ=F": {
    "last_date": "2026-12-18",
-   "last": 88.23,
-   "ret_3m": -12.07
+   "last": 90.02,
+   "ret_3m": -10.29
   },
   "QQQ": {
-   "last_date": "2026-12-17",
-   "last": 667.39,
-   "ret_3m": -7.49
+   "last_date": "2026-12-18",
+   "last": 677.9,
+   "ret_3m": -8.57
   },
   "MSFT": {
-   "last_date": "2026-12-17",
-   "last": 439.2,
-   "ret_3m": -11.05
+   "last_date": "2026-12-18",
+   "last": 452.15,
+   "ret_3m": -9.86
   },
   "ORCL": {
-   "last_date": "2026-12-17",
-   "last": 120.01,
-   "ret_3m": -18.7
+   "last_date": "2026-12-18",
+   "last": 120.46,
+   "ret_3m": -18.91
   }
  },
  "derived": {
   "A10_spx_vs_ma10_pct": -0.59,
   "A10_ma10": 7344.8,
-  "A2_spx_minus_rsp_3m": -6.1,
-  "A3_xly_minus_spx_3m": 9.87,
-  "A3_xly_xlp_vs_ma200_pct": -3.29,
+  "A2_spx_minus_rsp_3m": -7.08,
+  "A3_xly_minus_spx_3m": 10.82,
+  "A3_xly_xlp_vs_ma200_pct": -2.58,
   "A4_vix_minus_vix3m": -2.9
  },
  "errors": {
